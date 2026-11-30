@@ -1,0 +1,1 @@
+# el-yazisi-rakam-siniflandirma
